@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{810dd7f4-c53a-421c-83e9-7faa7008963d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{f08e05bf-e5ea-469d-b521-fdb752261a34}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="练习素材">
+      <UniqueIdentifier>{7b17e032-c10b-4203-888a-0d933b45c9c8}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClInclude Include="ExerciseIO.hpp">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="PartEdges.hpp">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <None Include="assets\1.jpg">
+      <Filter>练习素材</Filter>
+    </None>
+    <None Include="assets\workpiece_crop.jpg">
+      <Filter>练习素材</Filter>
+    </None>
+  </ItemGroup>
+</Project>

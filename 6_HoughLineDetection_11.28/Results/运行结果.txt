@@ -1,0 +1,7 @@
+﻿霍夫直线检测（课堂练习 3）
+配置：Release / x64，OpenCV 5.0.0
+输入：1.jpg
+
+Extended lines: 2
+Upper edge: (199, 209) -> (582, 251)
+Lower edge: (190, 339) -> (569, 383)
