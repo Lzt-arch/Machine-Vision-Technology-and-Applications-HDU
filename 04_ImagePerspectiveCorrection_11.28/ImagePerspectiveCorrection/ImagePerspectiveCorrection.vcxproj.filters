@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{b87aa3dc-31d2-4ac8-971e-9fb7ba97c8a6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{560af949-580d-44e7-9f06-4784caa875a8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="练习素材">
+      <UniqueIdentifier>{c36da644-cf89-434d-b197-4ff0a77c2275}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClInclude Include="ExerciseIO.hpp">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Perspective.hpp">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <None Include="assets\1.png">
+      <Filter>练习素材</Filter>
+    </None>
+  </ItemGroup>
+</Project>
