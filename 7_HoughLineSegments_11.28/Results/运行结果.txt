@@ -1,0 +1,10 @@
+﻿霍夫线段检测（课堂练习 4）
+配置：Release / x64，OpenCV 5.0.0
+输入：1.jpg
+
+Finite line segments: 5
+Outer upper edge: (199, 209) -> (582, 251)
+Outer lower edge: (190, 339) -> (569, 383)
+Outer right edge: (583, 253) -> (570, 382)
+Slot upper edge: (251, 246) -> (368, 260)
+Slot lower edge: (244, 311) -> (361, 325)
