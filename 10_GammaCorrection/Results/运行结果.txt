@@ -1,0 +1,6 @@
+﻿第11周实验3：用 Gamma 矫正找隐藏文字
+Gamma = 0.25，画面右侧的隐藏文字是“李竹老师超级帅”。
+配置：Release / x64，OpenCV 5.0.0
+
+Text detail: text_detail.png (right side, 3x zoom)
+Gamma: 0.25
