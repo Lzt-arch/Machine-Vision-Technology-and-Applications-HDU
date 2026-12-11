@@ -1,0 +1,9 @@
+﻿第11周实验2：三通道直方图均衡
+输出为三通道彩色图，三个通道均已独立均衡。
+配置：Release / x64，OpenCV 5.0.0
+
+Input channels: 3
+Output channels: 3
+B mean: 14.3639 -> 134.038
+G mean: 17.273 -> 134.537
+R mean: 16.1989 -> 135.289
