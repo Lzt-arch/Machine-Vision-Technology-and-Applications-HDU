@@ -1,0 +1,6 @@
+﻿第11周实验1：Gamma 矫正的两种实现
+逐像素计算和查表得到的像素最大绝对差为 0。
+配置：Release / x64，OpenCV 5.0.0
+
+Gamma: 0.55
+Maximum absolute difference: 0
